@@ -10,3 +10,17 @@
     "openai": "^6.0.0"
   }
 }
+{
+  "name": "vibey-voice-server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
